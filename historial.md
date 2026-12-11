@@ -11,3 +11,8 @@ Archivo mantenido por la tarea programada. Cada bloque es una semana.
 - Noticias: Declaración conjunta Anthropic y OpenAI sobre criptografía (https://www.anthropic.com/news/joint-statement-cryptography); Declaración conjunta post-cuántica (https://www.anthropic.com/news/joint-statement-post-quantum-cryptography); Gemini 4 Live y Live Translate (https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-live-gemini-4-live-translate/)
 - Idea de producto: Chequeo de seguridad digital para la familia
 - Ejercicio: Auditoría de seguridad personal con Claude
+
+## 4 dic – 11 dic 2026 — enviado
+- Noticias: Claude Tag en Slack GA (https://code.claude.com/docs/en/changelog); /plugin install desde git y skills en background (https://code.claude.com/docs/en/changelog); reanudar workflows con p en /workflows (https://code.claude.com/docs/en/changelog); cambios de seguridad/permisos en Claude Code 2.1.339–2.1.345 (https://code.claude.com/docs/en/changelog); Haiku 5.5 en Bedrock/Vertex/Foundry (https://code.claude.com/docs/en/changelog); actualización del Risk Report (https://www.anthropic.com/news/risk-report-updates)
+- Idea de producto: Claude de guardia para un pequeño negocio en Slack (Claude Tag)
+- Ejercicio: Modo plan en Claude Code y /changelog
