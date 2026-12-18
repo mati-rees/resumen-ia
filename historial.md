@@ -16,3 +16,8 @@ Archivo mantenido por la tarea programada. Cada bloque es una semana.
 - Noticias: Claude Tag en Slack GA (https://code.claude.com/docs/en/changelog); /plugin install desde git y skills en background (https://code.claude.com/docs/en/changelog); reanudar workflows con p en /workflows (https://code.claude.com/docs/en/changelog); cambios de seguridad/permisos en Claude Code 2.1.339–2.1.345 (https://code.claude.com/docs/en/changelog); Haiku 5.5 en Bedrock/Vertex/Foundry (https://code.claude.com/docs/en/changelog); actualización del Risk Report (https://www.anthropic.com/news/risk-report-updates)
 - Idea de producto: Claude de guardia para un pequeño negocio en Slack (Claude Tag)
 - Ejercicio: Modo plan en Claude Code y /changelog
+
+## 11 dic – 18 dic 2026 — enviado
+- Noticias: Claude Code 2.1.346–2.1.352: Ctrl+X Y/O en auto mode, 64 subagentes, /code-review --stack (https://code.claude.com/docs/en/changelog); Claude Conjectures (https://www.anthropic.com/conjectures); Model Hardware Standard con Arm (https://www.anthropic.com/news/model-hardware-standard-arm)
+- Idea de producto: Asistente de permisos para equipos con Claude Code
+- Ejercicio: Flujo de permisos y reparto de tarea entre subagentes
