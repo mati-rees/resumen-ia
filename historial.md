@@ -21,3 +21,8 @@ Archivo mantenido por la tarea programada. Cada bloque es una semana.
 - Noticias: Claude Code 2.1.346–2.1.352: Ctrl+X Y/O en auto mode, 64 subagentes, /code-review --stack (https://code.claude.com/docs/en/changelog); Claude Conjectures (https://www.anthropic.com/conjectures); Model Hardware Standard con Arm (https://www.anthropic.com/news/model-hardware-standard-arm)
 - Idea de producto: Asistente de permisos para equipos con Claude Code
 - Ejercicio: Flujo de permisos y reparto de tarea entre subagentes
+
+## 18 dic – 25 dic 2026 — enviado
+- Noticias: Claude Opus 5.6 y Sonnet 5.6 (https://www.anthropic.com/news/claude-opus-5-6); doble de uso hasta el 3 ene (https://www.anthropic.com/news/claude-opus-5-6); Claude 3D Builds y Duet (https://www.anthropic.com/news/claude-opus-5-6); Claude Code 2.1.354 modelos 5.6 por defecto (https://code.claude.com/docs/en/changelog); Claude Code 2.1.353 ctrl+x d (https://code.claude.com/docs/en/changelog); alineación y límite a auto-mejora (https://www.anthropic.com/news)
+- Idea de producto: Comparador de documentos con gráficos
+- Ejercicio: Probar la visión de Opus 5.6 con un gráfico denso
